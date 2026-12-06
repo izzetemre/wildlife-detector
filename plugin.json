@@ -1,0 +1,48 @@
+{
+  "formatVersion": 1,
+  "id": "themachine.wildlife",
+  "name": "Wildlife detector",
+  "version": "0.1.0",
+  "publisher": "TheMachine",
+  "type": "image",
+  "model": {
+    "file": "model.tflite",
+    "sha256": "57f74ae86d4b5b929432ad20b8c94a15aa269aac6f01ea06811bb23522984c3b",
+    "sizeBytes": 9530296
+  },
+  "input": {
+    "width": 320,
+    "height": 320,
+    "colorOrder": "RGB",
+    "dataType": "uint8"
+  },
+  "output": {
+    "type": "boxes",
+    "boxesTensor": 0,
+    "classesTensor": 1,
+    "scoresTensor": 2,
+    "countTensor": 3
+  },
+  "classes": [
+    "Wild boar",
+    "Bear",
+    "Deer",
+    "Coyote",
+    "Fox",
+    "Lynx",
+    "Rabbit",
+    "Raccoon",
+    ""
+  ],
+  "recommendedSettings": {
+    "confidenceThreshold": 0.5,
+    "consecutiveFrames": 3,
+    "minBoxRatio": 0.004,
+    "cooldownSeconds": 120
+  },
+  "licenses": {
+    "code": "BSD-3-Clause",
+    "weights": "Apache-2.0",
+    "trainingData": "Not distributed"
+  }
+}
